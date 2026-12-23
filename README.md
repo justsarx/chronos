@@ -2,7 +2,7 @@
 
 An interactive, zero-dependency physics, artificial life, optics, and generative Web Audio observatory bundled into a single self-contained HTML page.
 
-**Live demo:** https://justsarx.github.io/chronos/
+**Live demo:** https://justsarx.me/chronos/
 
 ## Modes
 
